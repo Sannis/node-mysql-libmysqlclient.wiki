@@ -12,8 +12,8 @@ See the [[Documentation]] page.
 
 h2. Roadmap
 
-Version v0.1: Write synchronous bindings with mostly used functions
-Version v0.2: Implement rarely used functions
+Version v0.1: Write synchronous bindings with mostly used functions. Deadline at 15 April.
+Version v0.2: Implement rarely used functions. Deadline at 15 May.
 
 h2. License & Copyright
 
