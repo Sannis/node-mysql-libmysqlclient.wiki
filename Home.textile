@@ -12,14 +12,14 @@ Documentation, API reference and examples available in "/docs/":http://github.co
 
 h2. Roadmap
 
-Version v0.1: Write synchronous bindings with mostly used functions.
+Version v0.1: Write synchronous bindings with mostly used functions. Deadline at 15 April.
 * MysqlSyncConn will be full written
 * MysqlSyncRes will be full written
 
-Version v0.2: Implement prepared statements and rarely used functions.
+Version v0.2: Implement prepared statements and rarely used functions. Deadline at 5 May.
 * MysqlSyncStmt will be full written
 
-Version v0.3->v1.0: Implement asynchronous for mostly used functions.
+Version v0.3->v1.0: Implement asynchronous for mostly used functions. Deadline at 25 May.
 
 h2. License & Copyright
 
