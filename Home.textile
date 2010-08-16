@@ -1,6 +1,6 @@
 h2. MySQL synchronous bindings for Node.js
 
-The code of bindings lives at "github.com/Sannis/node-mysql-sync":http://github.com/Sannis/node-mysql-sync/.
+The code of bindings lives at "github.com/Sannis/node-mysql-libmysqlclient":http://github.com/Sannis/node-mysql-libmysqlclient/.
 
 You can read about Node.js at "nodejs.org":http://nodejs.org/ and "wiki.github.com/ry/node":http://wiki.github.com/ry/node/.
 
@@ -8,7 +8,7 @@ The two files required to use these bindings are mysql-sync.js and build/default
 
 h2. Documentation
 
-Documentation, API reference and examples available in "/docs/":http://github.com/Sannis/node-mysql-sync/tree/master/docs directory of the repository.
+Documentation, API reference and examples available in "/docs/":http://github.com/Sannis/node-mysql-libmysqlclient/tree/master/docs directory of the repository.
 
 h2. Roadmap
 
