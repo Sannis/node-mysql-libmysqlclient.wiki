@@ -1,21 +1,21 @@
-h2. MySQL synchronous binding for Node.js
+h2. MySQL synchronous bindings for Node.js
 
-The code of binding lives at "github.com/Sannis/node-mysql":http://github.com/Sannis/node-mysql/.
+The code of bindings lives at "github.com/Sannis/node-mysql":http://github.com/Sannis/node-mysql/.
 
 You can read about Node.js at "nodejs.org":http://nodejs.org/ and "wiki.github.com/ry/node":http://wiki.github.com/ry/node/.
 
-The two files required to use these binding are mysql-sync.js and build/default/mysql_sync_binding.node. Put this directory in your NODE_PATH or copy those two files where you need them.
+The two files required to use these bindings are mysql-sync.js and build/default/mysql_sync_binding.node. Put this directory in your NODE_PATH or copy those two files where you need them.
 
 h2. Documentation
 
 See the [[API: Synchronous]] page.
-Asynchronous API documentation will appear after corresponding binding will be released.
+Asynchronous API documentation will appear after corresponding bindings will be released.
 
 h2. Roadmap
 
-Version v0.1: Write synchronous binding with mostly used functions
-Version v0.2: Write asynchronous binding
-Version v0.3: Implement rarely used functions in both bindings.
+Version v0.1: Write synchronous bindings with mostly used functions
+Version v0.2: Write asynchronous bindings
+Version v0.3: Implement rarely used functions in both bindings
 
 h2. License & Copyright
 
