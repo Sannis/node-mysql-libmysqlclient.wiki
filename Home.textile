@@ -8,7 +8,7 @@ The two files required to use these bindings are mysql-sync.js and build/default
 
 h2. Documentation
 
-See the [[Documentation]] page.
+Documentation, API reference and examples available in "/docs/":http://github.com/Sannis/node-mysql-sync/tree/master/docs directory of the repository.
 
 h2. Roadmap
 
