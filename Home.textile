@@ -8,14 +8,12 @@ The two files required to use these bindings are mysql-sync.js and build/default
 
 h2. Documentation
 
-See the [[API: Synchronous]] page.
-Asynchronous API documentation will appear after corresponding bindings will be released.
+See the [[Documentation]] page.
 
 h2. Roadmap
 
 Version v0.1: Write synchronous bindings with mostly used functions
-Version v0.2: Write asynchronous bindings
-Version v0.3: Implement rarely used functions in both bindings
+Version v0.2: Implement rarely used functions in both bindings
 
 h2. License & Copyright
 
