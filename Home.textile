@@ -25,6 +25,6 @@ h2. License & Copyright
 
 MIT License. See license text in file LICENSE.
 
-Copyright (C) 2010 Oleg Efimov
+Copyright (C) 2010 Oleg "Sannis" Efimov
 E-mail: <a href="mailto:efimovov@gmail.com">efimovov@gmail.com</a>
 Site: <a href="http://sannis.ru">http://sannis.ru</a>
