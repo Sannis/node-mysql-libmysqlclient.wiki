@@ -13,7 +13,7 @@ See the [[Documentation]] page.
 h2. Roadmap
 
 Version v0.1: Write synchronous bindings with mostly used functions
-Version v0.2: Implement rarely used functions in both bindings
+Version v0.2: Implement rarely used functions
 
 h2. License & Copyright
 
