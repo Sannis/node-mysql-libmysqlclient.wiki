@@ -27,4 +27,4 @@ Copyright (C) 2010 Oleg "Sannis" Efimov
 E-mail: <a href="mailto:efimovov@gmail.com">efimovov@gmail.com</a>
 Site: <a href="http://sannis.ru">http://sannis.ru</a>
 
-See other contributors in README or on "contributors":http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributors page.
+See other contributors in "README":http://github.com/Sannis/node-mysql-libmysqlclient/blob/master/README or on "contributors":http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributors page.
