@@ -1,10 +1,10 @@
-h2. MySQL synchronous bindings for Node.js
+h2. MySQL bindings for Node.js
 
 The code of bindings lives at "github.com/Sannis/node-mysql-libmysqlclient":http://github.com/Sannis/node-mysql-libmysqlclient/.
 
 You can read about Node.js at "nodejs.org":http://nodejs.org/ and "wiki.github.com/ry/node":http://wiki.github.com/ry/node/.
 
-The two files required to use these bindings are mysql-sync.js and build/default/mysql_sync_binding.node. Put this directory in your NODE_PATH or copy those two files where you need them.
+The two files required to use these bindings are mysql-libmysqlclient.js and build/default/mysql_sync_binding.node. Put this directory in your NODE_PATH or copy those two files where you need them.
 
 h2. Documentation
 
@@ -12,14 +12,12 @@ Documentation, API reference and examples available in "/docs/":http://github.co
 
 h2. Roadmap
 
-Version v0.1: Write synchronous bindings with mostly used functions. Deadline at 15 April.
+Version v0.1: Write synchronous bindings with mostly used functions.
 * MysqlSyncConn will be full written
 * MysqlSyncRes will be full written
 
-Version v0.2: Implement prepared statements and rarely used functions. Deadline at 5 May.
+Version v0.2: Implement prepared statements and rarely used functions.
 * MysqlSyncStmt will be full written
-
-Version v0.3->v1.0: Implement asynchronous for mostly used functions. Deadline at 25 May.
 
 h2. License & Copyright
 
@@ -28,3 +26,5 @@ MIT License. See license text in file LICENSE.
 Copyright (C) 2010 Oleg "Sannis" Efimov
 E-mail: <a href="mailto:efimovov@gmail.com">efimovov@gmail.com</a>
 Site: <a href="http://sannis.ru">http://sannis.ru</a>
+
+See other contributors in README or on "contributors":http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributors page.
