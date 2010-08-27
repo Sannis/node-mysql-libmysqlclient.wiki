@@ -1,6 +1,6 @@
-You can email patches to "efimovov@gmail.com":mailto:efimovov@gmail.com or fork project and create pull request to contribute to my tree of node-mysql-libmysqlclient.
+You can email patches to "efimovov@gmail.com":mailto:efimovov@gmail.com or fork project and create pull request to contribute to my tree of node-mysql.
 
-Code style based to Node.js code styles, published at "wiki.github.com/ry/node/contributing":http://wiki.github.com/ry/node/contributing
+Code style based to Node.js code styles, published at "github.com/ry/node/wiki/contributing":http://github.com/ry/node/wiki/contributing
 
 # Discuss large changes before coding (this is good idea in collaborative development)
 # Javascript code should follow "Douglas Crockford code conventions for the javascript programming language":http://javascript.crockford.com/code.html and be run through "nodelint.js":http://github.com/tav/nodelint.js
