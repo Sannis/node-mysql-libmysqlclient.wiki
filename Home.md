@@ -1,4 +1,4 @@
-## Asynchronous MySQL bindings for [Node.js](http://nodejs.org/)
+## Asynchronous MySQL bindings for [Node.js](http://nodejs.org/) based on libmysqlclient
 
 The code of bindings lives at [github.com/Sannis/node-mysql-libmysqlclient](http://github.com/Sannis/node-mysql-libmysqlclient/).
 
