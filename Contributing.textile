@@ -3,10 +3,10 @@ You can email patches to "efimovov@gmail.com":mailto:efimovov@gmail.com or fork 
 Code style based to Node.js code styles, published at "github.com/ry/node/wiki/contributing":http://github.com/ry/node/wiki/contributing.
 
 # Discuss large changes before coding (this is good idea in collaborative development)
-# Javascript code should follow "Douglas Crockford code conventions for the javascript programming language":http://javascript.crockford.com/code.html and be run through "Nodelint":http://github.com/tav/nodelint
+# Javascript code should follow "Douglas Crockford code conventions for the javascript programming language":http://javascript.crockford.com/code.html and be run through "Nodelint":http://github.com/tav/nodelint.
 ** + code should has two space indention
 ** + multi-line <code>if</code> statements must have braces
-# C++ code should follow "Google's C++ style guide":http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml and be run through "cpplint.py":http://google-styleguide.googlecode.com/svn/trunk/cpplint/cpplint.py
+# C++ code should follow "Google's C++ style guide":http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml and be run through "cpplint.py":http://google-styleguide.googlecode.com/svn/trunk/cpplint/cpplint.py.
 # All code must be MIT licensed
 
 If you have cpplint.py and nodelint.js in $PATH, you can path node-mysql-libmysqlclient code throught them by executing:
