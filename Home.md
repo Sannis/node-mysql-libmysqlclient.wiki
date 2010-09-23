@@ -16,8 +16,6 @@ Other information for contributors available at [contributing](http://github.com
 
 MIT License. See license text in file [LICENSE](http://github.com/Sannis/node-mysql-libmysqlclient/blob/master/LICENSE)
 
-Copyright (C) 2010 Oleg "Sannis" Efimov.
-E-mail: <a href="mailto:efimovov@gmail.com">efimovov@gmail.com</a>.
-Site: <a href="http://sannis.ru">http://sannis.ru</a>.
+Author and maintainer: [Oleg "Sannis" Efimov](http://github.com/Sannis).
 
 See other contributors in [README](http://github.com/Sannis/node-mysql-libmysqlclient/blob/master/README.markdown).
