@@ -9,8 +9,8 @@ Extra information: [API](./api.html), [examples](./examples.html).
 ### For developers
 
 If you found bug in project, please post it to [issue tracker](http://github.com/Sannis/node-mysql-libmysqlclient/issues).
-You can email patches to <efimovov@gmail.com> or fork project and create pull request to contribute to my tree of node-mysql-libmysqlclient.
-Other information for contributors available at [contributing](http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributing) page.
+
+Information for contributors available at [contributing](http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributing) page.
 
 ### License and contributors
 
