@@ -1,5 +1,5 @@
-# Sync commonly used:
-The most common Sync methods that I use, could be a quick reference for you..
+# Quick overview
+A quick overview of the sync side of mysql-libmysqlclient.
 
 ```js
   createConnectionSync
