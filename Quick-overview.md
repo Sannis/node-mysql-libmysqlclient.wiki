@@ -13,8 +13,6 @@ A quick overview of the sync side of mysql-libmysqlclient, async methods are ava
 ```
   
 ## Sync example:
-In some cases it's more convenient to use the synchronous way. Example:
-
 ```js
   var mysql = require('mysql-libmysqlclient'),
       conn;
