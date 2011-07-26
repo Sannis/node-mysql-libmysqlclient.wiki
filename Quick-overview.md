@@ -25,7 +25,7 @@ A quick overview of the sync side of mysql-libmysqlclient, async methods are ava
     process.exit(1);
   }
   
-  var query = conn.querySync('SELECT answer FROM is WHERE superman='" + conn.escapeSync('alive?') + "');
+  var query = conn.querySync('SELECT answer FROM is WHERE superman="' + conn.escapeSync('alive?') + '"');
   console.log(query.fetchAllSync());
   console.log(query.numRowsSync());
   
