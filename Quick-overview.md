@@ -1,5 +1,5 @@
 # Quick overview
-A quick overview of the sync side of mysql-libmysqlclient.
+A quick overview of the sync side of mysql-libmysqlclient, async methods are available too.
 
 ```js
   createConnectionSync
@@ -13,7 +13,7 @@ A quick overview of the sync side of mysql-libmysqlclient.
 ```
   
 ## Sync example:
-In some cases it's more convenient to use the synchronous way. A quick example:
+In some cases it's more convenient to use the synchronous way. Example:
 
 ```js
   var mysql = require('mysql-libmysqlclient'),
@@ -35,7 +35,7 @@ In some cases it's more convenient to use the synchronous way. A quick example:
 ```
 
 ## Api
- A quick way to learn about the api, for more in dept information visit the [Api page]: http://sannis.github.com/node-mysql-libmysqlclient/api.html
+ A reference to the api, for more in dept information visit the [Api page]: http://sannis.github.com/node-mysql-libmysqlclient/api.html
 
 ```js
   Mysql-Libmysqlclient
