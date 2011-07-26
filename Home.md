@@ -4,7 +4,7 @@ The code of bindings lives at [github.com/Sannis/node-mysql-libmysqlclient](http
 
 Bindings homepage: <http://sannis.github.com/node-mysql-libmysqlclient>.
 
-Extra information: [API](http://sannis.github.com/node-mysql-libmysqlclient/api.html), [examples](http://sannis.github.com/node-mysql-libmysqlclient/examples.html).
+Extra information: [API](http://sannis.github.com/node-mysql-libmysqlclient/api.html), [examples](http://sannis.github.com/node-mysql-libmysqlclient/examples.html), [quick overview](https://github.com/Sannis/node-mysql-libmysqlclient/wiki/Quick-overview)
 
 ### For developers
 
