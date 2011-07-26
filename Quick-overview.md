@@ -33,7 +33,7 @@ A quick overview of the sync side of mysql-libmysqlclient, async methods are ava
 ```
 
 ## Api
- A reference to the api, for more in dept information visit the [Api page]: http://sannis.github.com/node-mysql-libmysqlclient/api.html
+ A reference to the api, for more in dept information visit the api page at http://sannis.github.com/node-mysql-libmysqlclient/api.html.
 
 ```js
   Mysql-Libmysqlclient
