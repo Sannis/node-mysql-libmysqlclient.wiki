@@ -3,6 +3,7 @@ A quick overview of the sync side of mysql-libmysqlclient, async methods are ava
 
 ```js
   createConnectionSync
+  setCharsetSync (MysqlConnection::SetCharsetSync)
   connectedSync (MysqlConnection::ConnectedSync)
   escapeSync (MysqlConnection::EscapeSync)
   querySync (MysqlConnection::QuerySync)
@@ -19,7 +20,8 @@ A quick overview of the sync side of mysql-libmysqlclient, async methods are ava
       
   conn = mysql.createConnectionSync();
   conn.connectSync('host', 'user', 'password', 'database', port);
-  
+  conn.setCharSetSync('utf8');
+
   if (!conn.connectedSync()) {
     console.log('no connection');
     process.exit(1);
