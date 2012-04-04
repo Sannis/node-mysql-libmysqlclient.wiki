@@ -10,7 +10,7 @@ Extra information: [API](http://sannis.github.com/node-mysql-libmysqlclient/api.
 
 If you found bug in project, please post it to [issue tracker](http://github.com/Sannis/node-mysql-libmysqlclient/issues).
 
-Information for contributors available at [contributing](http://github.com/Sannis/node-mysql-libmysqlclient/wiki/Contributing) page.
+Information for contributors available in [DEVELOPMENT](https://github.com/Sannis/node-mysql-libmysqlclient/blob/master/DEVELOPMENT.markdown) file.
 
 ### License and contributors
 
