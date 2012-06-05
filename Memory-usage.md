@@ -1,5 +1,3 @@
-## Memory usage
-
 There is profiling results gathered using `tools/memory-usage.profile.js`.
 
 Normal profile:
