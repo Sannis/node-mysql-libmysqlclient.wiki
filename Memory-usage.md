@@ -1,4 +1,4 @@
-There is profiling results gathered using `tools/memory-usage.profile.js`.
+There is profiling results gathered using `tools/memory-usage-profile.js`.
 
 
 ## Short profiles
