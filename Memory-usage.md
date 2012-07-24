@@ -1,6 +1,9 @@
 There is profiling results gathered using `tools/memory-usage-profile.js`.
 
-24-hours profiles waiting at the bottom of this page :)
+[24-hours profiles] waiting at the bottom of this page :)
+
+[24-hours profiles]: https://github.com/Sannis/node-mysql-libmysqlclient/wiki/Memory-usage#wiki-24hours
+
 
 ## Short profiles
 
@@ -35,7 +38,7 @@ Heavy GC (25 times per tick):
 [[images/memory-usage-profiles-120-minutes/gc-2.png]]
 
 
-## 24 hours profiles with auto GC
+## <a id="24hours" />24 hours profiles with auto GC
 
 Bindings connection class:
 [[images/memory-usage-profiles-24-hours/connection-binding-gc-0.png]]
